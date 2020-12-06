@@ -4,8 +4,9 @@ The mkmf-lite gem is a lightweight version of the mkmf library that ships as par
 
 # Supported Methods
 
-The mkmf-lite module currently includes three methods:
+The mkmf-lite module currently includes the following methods:
 
+* check_sizeof
 * have_func
 * have_header
 * have_struct_member
