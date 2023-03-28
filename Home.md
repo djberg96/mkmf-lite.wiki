@@ -27,6 +27,10 @@ class System
     if HAVE_PW_NAME
       # Do something
     end
+
+    if have_func('printf', 'stdio.h')
+      # Do something else
+    end
   end
 end
 ```
