@@ -33,4 +33,4 @@ end
 
 You may see a difference between the results of the methods provided here and the ones from Ruby's mkmf library. How is that possible?
 
-The difference is in the header files that are automatically included when a check is made. Ruby's mkmf library will always use `"ruby.h"` as an included header file. That header, in turn, includes several other header files whereas this library defaults to common header files, or just `<stdio.h>` and `<stdlib.h>` by default. This can lead to different results.
+The difference is in the header files that are automatically included when a check is made. Ruby's mkmf library will always use `"ruby.h"` as an included header file. That header, in turn, includes several other header files whereas this library only uses common header files, or just `<stdio.h>` and `<stdlib.h>` by default. This can lead to different results.
