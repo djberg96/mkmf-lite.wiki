@@ -37,7 +37,7 @@ class System
     end
 
     size = check_sizeof('div_t', 'stdlib.h')
-    eof = check_valueof('EOF', 'stdio.h'
+    eof = check_valueof('EOF', 'stdio.h')
   end
 end
 ```
