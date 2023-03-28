@@ -35,6 +35,8 @@ class System
     if have_header('stdio.h')
       # Other things
     end
+
+    size = check_sizeof('div_t', 'stdlib.h')
   end
 end
 ```
