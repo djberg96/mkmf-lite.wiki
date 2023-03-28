@@ -28,7 +28,7 @@ class System
       # Do something
     end
 
-    if have_func('printf', 'stdio.h')
+    if have_func('printf', 'stdio.h') # or just have_func('printf')
       # Do something else
     end
 
@@ -36,8 +36,8 @@ class System
       # Other things
     end
 
-    size = check_sizeof('div_t', 'stdlib.h')
-    eof = check_valueof('EOF', 'stdio.h')
+    size = check_sizeof('div_t', 'stdlib.h') # or just check_sizeof('div_t')
+    eof = check_valueof('EOF', 'stdio.h') # or just check_valueof('EOF')
   end
 end
 ```
