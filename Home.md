@@ -31,6 +31,10 @@ class System
     if have_func('printf', 'stdio.h')
       # Do something else
     end
+
+    if have_header('stdio.h')
+      # Other things
+    end
   end
 end
 ```
