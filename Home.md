@@ -13,7 +13,7 @@ The mkmf-lite module currently includes the following methods:
 
 # Example
 
-```
+```ruby
 require 'mkmf/lite'
 
 class System
