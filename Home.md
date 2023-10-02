@@ -42,6 +42,10 @@ class System
 end
 ```
 
+## Memoization
+
+The results of each call are memoized for speed via the Memoist library, since the odds of a result changing between calls is basically zero. You can always force the issue via the [Memoist API](https://github.com/matthewrudy/memoist).
+
 ## Possible Issues
 
 You may see a difference between the results of the methods provided here and the ones from Ruby's mkmf library. How is that possible?
