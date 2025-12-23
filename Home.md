@@ -12,6 +12,7 @@ The mkmf-lite module currently includes the following methods:
 * have_func
 * have_func_pointer
 * have_header
+* have_library
 * have_struct_member
 
 # Example
